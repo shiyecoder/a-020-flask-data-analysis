@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <!-- 主背景渐变：医疗深蓝 -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c2447"/>
+      <stop offset="50%" stop-color="#143a6d"/>
+      <stop offset="100%" stop-color="#0a1d3a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#1e63b8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1e63b8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#0fb8a3" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#0fb8a3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="65%" cy="20%" r="35%">
+      <stop offset="0%" stop-color="#3b8fd0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3b8fd0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.06"/>
+    </pattern>
+    <linearGradient id="dnaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0fb8a3" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#3b8fd0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0fb8a3" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bgGrad)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <rect width="1920" height="1080" fill="url(#glow1)"/>
+  <rect width="1920" height="1080" fill="url(#glow2)"/>
+  <rect width="1920" height="1080" fill="url(#glow3)"/>
+
+  <!-- 折线图（数据可视化元素） -->
+  <g opacity="0.18" stroke="#3b8fd0" stroke-width="2" fill="none">
+    <polyline points="100,800 220,720 340,760 460,640 580,680 700,560 820,600 940,500 1060,540 1180,420 1300,460 1420,360 1540,400 1660,300 1780,340"/>
+    <polyline points="100,860 220,820 340,840 460,760 580,800 700,720 820,740 940,660 1060,700 1180,620 1300,640 1420,560 1540,580 1660,500 1780,520" stroke="#0fb8a3"/>
+  </g>
+  <g opacity="0.22" fill="#3b8fd0">
+    <circle cx="100" cy="800" r="4"/><circle cx="340" cy="760" r="4"/><circle cx="580" cy="680" r="4"/>
+    <circle cx="820" cy="600" r="4"/><circle cx="1060" cy="540" r="4"/><circle cx="1300" cy="460" r="4"/>
+    <circle cx="1540" cy="400" r="4"/><circle cx="1780" cy="340" r="4"/>
+  </g>
+
+  <!-- DNA双螺旋（医学元素） -->
+  <g transform="translate(1450,550) scale(0.75)" opacity="0.35">
+    <path d="M 0 0 Q 80 100 0 200 Q -80 300 0 400 Q 80 500 0 600" stroke="url(#dnaGrad)" stroke-width="3" fill="none"/>
+    <path d="M 0 0 Q -80 100 0 200 Q 80 300 0 400 Q -80 500 0 600" stroke="url(#dnaGrad)" stroke-width="3" fill="none"/>
+    <line x1="-50" y1="50" x2="50" y2="50" stroke="#0fb8a3" stroke-width="1.5"/>
+    <line x1="-65" y1="100" x2="65" y2="100" stroke="#3b8fd0" stroke-width="1.5"/>
+    <line x1="-50" y1="150" x2="50" y2="150" stroke="#0fb8a3" stroke-width="1.5"/>
+    <line x1="-65" y1="250" x2="65" y2="250" stroke="#3b8fd0" stroke-width="1.5"/>
+    <line x1="-50" y1="300" x2="50" y2="300" stroke="#0fb8a3" stroke-width="1.5"/>
+    <line x1="-65" y1="350" x2="65" y2="350" stroke="#3b8fd0" stroke-width="1.5"/>
+    <line x1="-50" y1="450" x2="50" y2="450" stroke="#0fb8a3" stroke-width="1.5"/>
+    <line x1="-65" y1="500" x2="65" y2="500" stroke="#3b8fd0" stroke-width="1.5"/>
+    <line x1="-50" y1="550" x2="50" y2="550" stroke="#0fb8a3" stroke-width="1.5"/>
+  </g>
+
+  <!-- 心电图波形（医学元素） -->
+  <g transform="translate(0,950)" opacity="0.25" stroke="#0fb8a3" stroke-width="2.2" fill="none">
+    <polyline points="0,0 100,0 130,0 140,-30 150,30 160,-15 175,0 280,0 320,0 340,-40 360,50 380,-20 400,0 520,0 560,0 580,-30 600,30 620,-15 640,0 760,0 800,0 820,-40 840,50 860,-20 880,0 1000,0 1040,0 1060,-30 1080,30 1100,-15 1120,0 1240,0 1280,0 1300,-40 1320,50 1340,-20 1360,0 1480,0 1520,0 1540,-30 1560,30 1580,-15 1600,0 1720,0 1760,0 1780,-40 1800,50 1820,-20 1840,0 1920,0"/>
+  </g>
+
+  <!-- 装饰六边形（医学/科技元素） -->
+  <g opacity="0.12" stroke="#3b8fd0" stroke-width="1.5" fill="none">
+    <polygon points="200,200 240,180 280,200 280,240 240,260 200,240"/>
+    <polygon points="320,300 360,280 400,300 400,340 360,360 320,340"/>
+    <polygon points="180,380 220,360 260,380 260,420 220,440 180,420"/>
+  </g>
+
+  <!-- 圆环（数据点） -->
+  <g opacity="0.18" fill="none" stroke="#0fb8a3" stroke-width="1">
+    <circle cx="1700" cy="180" r="80"/>
+    <circle cx="1700" cy="180" r="55"/>
+    <circle cx="1700" cy="180" r="30"/>
+  </g>
+  <g opacity="0.15" fill="none" stroke="#3b8fd0" stroke-width="1">
+    <circle cx="280" cy="700" r="120"/>
+    <circle cx="280" cy="700" r="85"/>
+    <circle cx="280" cy="700" r="50"/>
+  </g>
+
+  <!-- 柔光遮罩 -->
+  <rect width="1920" height="1080" fill="#0a1d3a" opacity="0.18"/>
+</svg>

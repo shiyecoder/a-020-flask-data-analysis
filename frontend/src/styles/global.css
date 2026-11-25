@@ -1,0 +1,79 @@
+/* 全局样式 - 专业商业风（深蓝/青色基调，避免紫色橙色） */
+:root {
+  --primary: #1e63b8;       /* 主色：医疗深蓝 */
+  --primary-light: #4d88d4;
+  --primary-dark: #144a8c;
+  --accent: #0fb8a3;        /* 辅助：青色 */
+  --success: #14a866;
+  --warning: #d99a23;       /* 暖黄而非橙色 */
+  --danger: #d44545;
+  --bg-base: #f4f7fb;
+  --bg-card: #ffffff;
+  --text-primary: #1f2d3d;
+  --text-regular: #4a5568;
+  --text-secondary: #8492a6;
+  --border: #e3e8ef;
+}
+
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+
+a { color: var(--primary); text-decoration: none; }
+
+/* Element Plus 全局色调覆写 */
+.el-button--primary {
+  --el-button-bg-color: var(--primary);
+  --el-button-border-color: var(--primary);
+  --el-button-hover-bg-color: var(--primary-light);
+  --el-button-hover-border-color: var(--primary-light);
+}
+.el-menu, .el-menu--horizontal { border-bottom: none !important; }
+.el-card { border-radius: 8px; box-shadow: 0 2px 8px rgba(31, 45, 61, 0.06) !important; }
+
+/* 通用页面容器 */
+.page-container {
+  padding: 16px;
+}
+.search-bar {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(31, 45, 61, 0.04);
+}
+.search-bar .el-form-item { margin-bottom: 0; }
+.table-card { background:#fff; padding:16px; border-radius:8px; box-shadow: 0 2px 8px rgba(31, 45, 61, 0.04);}
+.pagination-wrap {
+  display: flex; justify-content: flex-end; margin-top: 16px;
+}
+
+/* 搜索下拉框统一宽度 */
+.search-select { width: 180px; }
+.search-input  { width: 200px; }
+
+/* 卡片标题 */
+.card-title {
+  font-size: 15px; font-weight: 600; color: var(--text-primary);
+  margin-bottom: 12px; display:flex; align-items:center;
+}
+.card-title::before {
+  content: ''; width: 3px; height: 14px; background: var(--primary);
+  margin-right: 8px; border-radius: 2px;
+}
+
+/* 表格表头不固定宽度（通过不设置 width 实现） */
+.el-table th { background:#f6f9fc !important; color: var(--text-primary) !important; font-weight: 600; }
+
+/* 滚动条 */
+::-webkit-scrollbar { width: 8px; height: 8px;}
+::-webkit-scrollbar-thumb { background: #c5cdd9; border-radius: 4px;}
+::-webkit-scrollbar-thumb:hover { background: #94a0b3; }
